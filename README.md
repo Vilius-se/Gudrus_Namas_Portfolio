@@ -8,6 +8,16 @@ Gudrus Namas is my personal engineering project, combining industrial communicat
 
 **Built by Vilius Šerpetauskas · Raspberry Pi 5 · Home Assistant · AI-assisted engineering**
 
+## Inside the app
+
+English adaptations of my Home Assistant screenshots. Select an image to view it at full size.
+
+[![Heating overview with room temperature, boiler telemetry and pellet costs](assets/heating.webp)](assets/heating.webp)
+
+| Room thermostat | Pellet inventory | Ash bin maintenance |
+| :---: | :---: | :---: |
+| [![Thermostat modes and setpoint](assets/thermostat.webp)](assets/thermostat.webp) | [![Pellet balance and refill entry](assets/pellets.webp)](assets/pellets.webp) | [![Ash level and maintenance estimate](assets/ash-bin.webp)](assets/ash-bin.webp) |
+
 ## What the platform does
 
 | Capability | Implementation |
@@ -64,10 +74,6 @@ The goal is to support evidence-based engineering decisions and explore predicti
 | Next steps | Improve pump measurement coverage, validate temperature measurements, refine weather-based thermal modeling and predictive analytics |
 
 V3.7.6.1 is the latest versioned heating module identified in the project repository during this review. Deployment and full restore verification for this specific version are separate checks; the version label is not a claim that every feature has been validated on the live system.
-
-## Visual documentation
-
-The cover and architecture diagram are original, high-level portfolio graphics. Real dashboard screenshots may be added after a review to remove identifying information and household telemetry.
 
 ## About the project
 
