@@ -4,31 +4,54 @@
 
 **A self-hosted smart home and heating intelligence platform built for a real residential environment.**
 
-Gudrus Namas is my personal engineering project, combining industrial communication, IoT, software development and time-series analytics. Its first major application is pellet-heating monitoring: turning raw equipment telemetry into useful information about system performance, fuel consumption, maintenance and reliability.
+Gudrus Namas is my personal engineering project, combining industrial communication, IoT, software development and time-series analytics. It began with pellet-heating monitoring and now brings heating, water-heater electricity accounting and household energy visualization together in one local interface.
 
 **Built by Vilius Šerpetauskas · Raspberry Pi 5 · Home Assistant · AI-assisted engineering**
 
-## Inside the app
+## Inside the app · V3.8.8
 
-English adaptations of my Home Assistant screenshots. Select an image to view it at full size.
+Browser captures of the actual versioned dashboard components running with a synthetic demonstration dataset. Some labels are adapted into English for the portfolio. No live household readings or private deployment information are shown. Select any image to view it at full size.
 
-[![Heating overview with room temperature, boiler telemetry and pellet costs](assets/heating.webp)](assets/heating.webp)
+[View the complete dashboard gallery](GALLERY.md)
 
-| Room thermostat | Pellet inventory | Ash bin maintenance |
+### Heating overview
+
+[![Heating dashboard with room temperature history and two-hour forecast, animated boiler and radiator circuit, pellet and ash levels, and weekly fuel consumption](assets/heating.webp)](assets/heating.webp)
+
+### Mobile controls
+
+| Thermostat | Pellet inventory | Ash-bin maintenance |
 | :---: | :---: | :---: |
-| [![Thermostat modes and setpoint](assets/thermostat.webp)](assets/thermostat.webp) | [![Pellet balance and refill entry](assets/pellets.webp)](assets/pellets.webp) | [![Ash level and maintenance estimate](assets/ash-bin.webp)](assets/ash-bin.webp) |
+| [![Thermostat control modal](assets/thermostat.webp)](assets/thermostat.webp) | [![Pellet inventory and refill modal](assets/pellets.webp)](assets/pellets.webp) | [![Ash level and emptying modal](assets/ash-bin.webp)](assets/ash-bin.webp) |
+
+### Weather-responsive design
+
+Weather changes the appearance of the same interface. Rain droplets and frost remain behind readable telemetry, while animated combustion, water flow and radiator heating reflect the equipment states. Each user can choose an animation mode. A clear night can show occasional shooting stars.
+
+| Rain on glass · mobile | Clear night · mobile |
+| :---: | :---: |
+| [![Rain droplets behind heating telemetry](assets/mobile-rain.webp)](assets/mobile-rain.webp) | [![Night sky with a shooting star and active heating](assets/night.webp)](assets/night.webp) |
+
+[![Snowfall and subtle frost on the heating dashboard](assets/snow.webp)](assets/snow.webp)
+
+### Electricity
+
+[![Water heater electricity accounting with consumption, costs and household energy charts](assets/electricity.webp)](assets/electricity.webp)
+
+The electricity module supports period totals, optional day/night tariffs, meter-based history and data coverage indicators. The captured values and home-meter charts illustrate the interface; they are not evidence of live meter installation.
 
 ## What the platform does
 
 | Capability | Implementation |
 |---|---|
-| Heating monitoring | Boiler and burner telemetry, operating modes, temperatures and heating cycles |
-| Fuel & energy analytics | Calculated pellet consumption, fuel costs, estimated hopper balance and circulation-pump analysis |
-| Maintenance tracking | Cleaning history, maintenance events and estimated ash accumulation |
+| Heating monitoring | Boiler and burner telemetry, operating modes, temperatures, heating cycles and animated circuit visualization |
+| Fuel & energy analytics | Controller-reported pellet level, calculated consumption, costs and forecasts; pump and water-heater electricity accounting |
+| Maintenance tracking | Cleaning history, maintenance events, adjustable reminders and estimated ash accumulation |
 | Smart thermostat integration | Local MQTT connectivity, thermostat demand analysis and configurable access |
-| Data visualization | Custom mobile-oriented Home Assistant dashboards, historical charts and Grafana |
+| Data visualization | Responsive Home Assistant dashboard, modal controls, consumption charts, weather panorama and Grafana |
+| Predictive analytics | Two-hour room-temperature estimate, weather-informed pellet-use forecasts and estimated refilling/emptying dates |
 | Diagnostics & resilience | Data freshness checks, alert history, service monitoring, backups and recovery workflows |
-| AI-assisted analysis | Structured telemetry exports designed to support engineering interpretation and troubleshooting |
+| AI-assisted analysis | Structured telemetry exports for diagnostics, including heating and water-heater electricity |
 
 ## System architecture
 
@@ -59,21 +82,21 @@ The diagram describes functional layers, not a network or security configuration
 
 ## Applied AI
 
-AI is used as an engineering assistant for development, diagnostics and the interpretation of structured telemetry. The project includes an AI Analyst export workflow that packages heating cycles, thermostat demand, temperature behavior and data-quality context into a format suitable for further analysis.
+AI is used as an engineering assistant for development, diagnostics and the interpretation of structured telemetry. The project includes an AI Analyst export workflow that packages heating cycles, thermostat demand, temperature behavior, electricity accounting and data-quality context into a format suitable for further analysis.
 
 The goal is to support evidence-based engineering decisions and explore predictive heating strategies. **AI-assisted analysis is not the same as autonomous safety-critical control.** The boiler controller retains its own protective logic.
 
 ## Project status
 
-**Active personal project · Heating module V3.7.6.1 · December 2026**
+**Active personal project · Heating module V3.8.8 · December 2026**
 
 | Status | Scope |
 |---|---|
 | Established foundation | Self-hosted infrastructure, heating acquisition, custom dashboards, storage, analytics and backup workflows |
-| Under active refinement | Cycle completeness, thermostat demand analysis, maintenance tracking, sensor calibration and mobile UI |
-| Next steps | Improve pump measurement coverage, validate temperature measurements, refine weather-based thermal modeling and predictive analytics |
+| Latest prepared release | Responsive UI, room-temperature forecasts, consumption and cost charts, electricity accounting, personal animation preferences, weather effects and modal controls |
+| Under active refinement | Sensor calibration, prediction validation, pump telemetry coverage, persistent accounting and live-device integration |
 
-V3.7.6.1 is the latest versioned heating module identified in the project repository during this review. Deployment and full restore verification for this specific version are separate checks; the version label is not a claim that every feature has been validated on the live system.
+V3.8.8 is the latest prepared versioned dashboard release. It has been exercised in automated and browser-based tests; live deployment and restore verification are separate checks. Forecasts are estimates, not guaranteed future measurements. The home-energy module is designed to accept compatible metering hardware as the system expands.
 
 ## About the project
 
